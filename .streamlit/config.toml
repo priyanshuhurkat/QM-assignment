@@ -1,0 +1,13 @@
+[server]
+# Uploaded files are held in memory per session; keep them reasonably small.
+maxUploadSize = 50
+
+[client]
+# Show only the exception type in the browser so error messages never echo uploaded data.
+showErrorDetails = "type"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1F4E79"
